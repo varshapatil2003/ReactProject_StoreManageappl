@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": "0cda",
+      "productName": "bluetooth",
+      "price": "2000",
+      "category": "electronics",
+      "isAvailable": false
+    },
+    {
+      "id": "089e",
+      "productName": "Washingmachine",
+      "price": "2222",
+      "category": "electronics",
+      "isAvailable": true
+    }
+  ]
+}
